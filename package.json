@@ -1,0 +1,13 @@
+{
+  "name": "docx-extractor",
+  "version": "1.0.0",
+  "description": "Extract text from .docx files via HTTP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "xml2js": "^0.6.2"
+  }
+}
